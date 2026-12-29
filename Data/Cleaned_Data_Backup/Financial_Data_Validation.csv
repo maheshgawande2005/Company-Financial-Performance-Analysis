@@ -1,0 +1,55 @@
+Company,Fiscal_Year,End_Date,Missing_Required_Metrics,Operating_Income_Difference,Operating_Expenses_Difference,Capital_Expenditure,Free_Cash_Flow,Operating_Expense_Component_Gap,Operating_Expenses_Source,Component_Reconciliation_Status,Duplicate_Company_Period,Analysis_Ready
+Alphabet,2012,2012-12-31,"Revenue, Cost_of_Revenue, Gross_Profit, Operating_Expenses, Operating_Income, Net_Income",,,,,,Unavailable,Not testable - missing inputs,False,False
+Alphabet,2013,2013-12-31,,0.0,,7358.0,11301.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2014,2014-12-31,,0.0,,11014.0,12010.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2015,2015-12-31,,0.0,,9950.0,16622.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2016,2016-12-31,,0.0,,10212.0,25824.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2017,2017-12-31,,-2736.0,,13184.0,23907.0,2736.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Alphabet,2018,2018-12-31,,-5071.0,,25139.0,22832.0,5071.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Alphabet,2019,2019-12-31,,-1697.0,,23548.0,30972.0,1697.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Alphabet,2020,2020-12-31,,0.0,,22281.0,42843.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2021,2021-12-31,,0.0,,24640.0,67012.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2022,2022-12-31,,0.0,,31485.0,60010.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2023,2023-12-31,,0.0,,32251.0,69495.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2024,2024-12-31,,0.0,,52535.0,72764.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2025,2025-12-31,,0.0,,91447.0,73266.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Apple,2006,2006-09-30,"Revenue, Cost_of_Revenue, Gross_Profit, Operating_Expenses, Operating_Income, Net_Income",,,,,,Unavailable,Not testable - missing inputs,False,False
+Apple,2007,2007-09-29,,0.0,0.0,,,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2008,2008-09-27,,0.0,0.0,,,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2009,2009-09-26,,0.0,0.0,,,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2010,2010-09-25,,0.0,0.0,,,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2011,2011-09-24,,0.0,0.0,,,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2012,2012-09-29,,0.0,0.0,,,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2013,2013-09-28,,0.0,0.0,8165.0,45501.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2014,2014-09-27,,0.0,0.0,9571.0,,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2015,2015-09-26,,0.0,0.0,11247.0,70019.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2016,2016-09-24,,0.0,0.0,12734.0,53497.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2017,2017-09-30,,0.0,0.0,12451.0,51774.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2018,2018-09-29,,0.0,0.0,13313.0,64121.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2019,2019-09-28,,0.0,0.0,10495.0,58896.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2020,2020-09-26,,0.0,0.0,7309.0,73365.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2021,2021-09-25,,0.0,0.0,11085.0,92953.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2022,2022-09-24,,0.0,0.0,10708.0,111443.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2023,2023-09-30,,0.0,0.0,10959.0,99584.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2024,2024-09-28,,0.0,0.0,9447.0,108807.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2025,2025-09-27,,0.0,0.0,12715.0,98767.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2026,2026-09-26,,0.0,0.0,9041.0,136056.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2008,2008-06-30,,0.0,,3182.0,18430.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2009,2009-06-30,,0.0,,3119.0,15918.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2010,2010-06-30,,0.0,,1977.0,22096.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2011,2011-06-30,,0.0,0.0,2355.0,24639.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2012,2012-06-30,,-6193.0,6193.0,2305.0,29321.0,6193.0,SEC reported OperatingExpenses tag,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2013,2013-06-30,,0.0,0.0,4257.0,24576.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2014,2014-06-30,,-127.0,127.0,5485.0,,127.0,SEC reported OperatingExpenses tag,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2015,2015-06-30,,-10011.0,10011.0,5944.0,,10011.0,SEC reported OperatingExpenses tag,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2016,2016-06-30,,-1110.0,,8343.0,24982.0,1110.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2017,2017-06-30,,-306.0,,8129.0,31378.0,306.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2018,2018-06-30,,0.0,,11632.0,32252.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2019,2019-06-30,,0.0,,13925.0,38260.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2020,2020-06-30,,0.0,,15441.0,45234.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2021,2021-06-30,,0.0,,20622.0,56118.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2022,2022-06-30,,0.0,,23886.0,65149.0,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2023,2023-06-30,,0.0,0.0,28107.0,59475.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2024,2024-06-30,,0.0,0.0,44477.0,74071.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2025,2025-06-30,,0.0,0.0,64551.0,71611.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2026,2026-06-30,,0.0,0.0,115948.0,66987.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True

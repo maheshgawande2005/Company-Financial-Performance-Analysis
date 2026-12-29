@@ -1,5 +1,6 @@
 Company,Metric,SEC_Tag,fy,fp,Fiscal_Year,start,end,filed,accn,val,Value_Millions,Fact_Type
 Alphabet,Stockholders_Equity,StockholdersEquity,2015.0,FY,2012,,2012-12-31,2016-02-11,0001652044-16-000012,71570000000,71570.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2015.0,FY,2013,2013-01-01,2013-12-31,2016-02-11,0001652044-16-000012,7358000000,7358.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2015.0,FY,2013,2013-01-01,2013-12-31,2016-02-11,0001652044-16-000012,21993000000,21993.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2015.0,FY,2013,2013-01-01,2013-12-31,2016-02-11,0001652044-16-000012,-857000000,-857.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2015.0,FY,2013,2013-01-01,2013-12-31,2016-02-11,0001652044-16-000012,4432000000,4432.0,Duration
@@ -11,6 +12,7 @@ Alphabet,Research_Development,ResearchAndDevelopmentExpense,2015.0,FY,2013,2013-
 Alphabet,Revenue,Revenues,2015.0,FY,2013,2013-01-01,2013-12-31,2016-02-11,0001652044-16-000012,55519000000,55519.0,Duration
 Alphabet,Selling_Marketing,SellingAndMarketingExpense,2015.0,FY,2013,2013-01-01,2013-12-31,2016-02-11,0001652044-16-000012,6554000000,6554.0,Duration
 Alphabet,Stockholders_Equity,StockholdersEquity,2016.0,FY,2013,,2013-12-31,2017-02-03,0001652044-17-000008,86977000000,86977.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2016.0,FY,2014,2014-01-01,2014-12-31,2017-02-03,0001652044-17-000008,11014000000,11014.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2016.0,FY,2014,2014-01-01,2014-12-31,2017-02-03,0001652044-17-000008,25691000000,25691.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2016.0,FY,2014,2014-01-01,2014-12-31,2017-02-03,0001652044-17-000008,-2087000000,-2087.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2016.0,FY,2014,2014-01-01,2014-12-31,2017-02-03,0001652044-17-000008,5851000000,5851.0,Duration
@@ -23,6 +25,7 @@ Alphabet,Revenue,Revenues,2016.0,FY,2014,2014-01-01,2014-12-31,2017-02-03,000165
 Alphabet,Selling_Marketing,SellingAndMarketingExpense,2016.0,FY,2014,2014-01-01,2014-12-31,2017-02-03,0001652044-17-000008,8131000000,8131.0,Duration
 Alphabet,Stockholders_Equity,StockholdersEquity,2017.0,FY,2014,,2014-12-31,2018-02-06,0001652044-18-000007,103860000000,103860.0,Instant
 Alphabet,Total_Assets,Assets,2015.0,FY,2014,,2014-12-31,2016-02-11,0001652044-16-000012,129187000000,129187.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2017.0,FY,2015,2015-01-01,2015-12-31,2018-02-06,0001652044-18-000007,9950000000,9950.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2017.0,FY,2015,2015-01-01,2015-12-31,2018-02-06,0001652044-18-000007,28164000000,28164.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2017.0,FY,2015,2015-01-01,2015-12-31,2018-02-06,0001652044-18-000007,-4225000000,-4225.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2017.0,FY,2015,2015-01-01,2015-12-31,2018-02-06,0001652044-18-000007,6136000000,6136.0,Duration
@@ -36,6 +39,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2017.0,FY,2015,2015-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2018.0,FY,2015,,2015-12-31,2019-02-05,0001652044-19-000004,120331000000,120331.0,Instant
 Alphabet,Total_Assets,Assets,2016.0,FY,2015,,2015-12-31,2017-02-03,0001652044-17-000008,147461000000,147461.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2016.0,FY,2015,,2015-12-31,2017-02-03,0001652044-17-000008,27130000000,27130.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2018.0,FY,2016,2016-01-01,2016-12-31,2019-02-05,0001652044-19-000004,10212000000,10212.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2018.0,FY,2016,2016-01-01,2016-12-31,2019-02-05,0001652044-19-000004,35138000000,35138.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2018.0,FY,2016,2016-01-01,2016-12-31,2019-02-05,0001652044-19-000004,-8332000000,-8332.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2018.0,FY,2016,2016-01-01,2016-12-31,2019-02-05,0001652044-19-000004,6985000000,6985.0,Duration
@@ -49,6 +53,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2018.0,FY,2016,2016-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2019.0,FY,2016,,2016-12-31,2020-02-04,0001652044-20-000008,139036000000,139036.0,Instant
 Alphabet,Total_Assets,Assets,2017.0,FY,2016,,2016-12-31,2018-02-06,0001652044-18-000007,167497000000,167497.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2017.0,FY,2016,,2016-12-31,2018-02-06,0001652044-18-000007,28461000000,28461.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2019.0,FY,2017,2017-01-01,2017-12-31,2020-02-04,0001652044-20-000008,13184000000,13184.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2019.0,FY,2017,2017-01-01,2017-12-31,2020-02-04,0001652044-20-000008,45583000000,45583.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2019.0,FY,2017,2017-01-01,2017-12-31,2020-02-04,0001652044-20-000008,-8298000000,-8298.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2019.0,FY,2017,2017-01-01,2017-12-31,2020-02-04,0001652044-20-000008,6840000000,6840.0,Duration
@@ -62,6 +67,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2019.0,FY,2017,2017-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2020.0,FY,2017,,2017-12-31,2021-02-03,0001652044-21-000010,152502000000,152502.0,Instant
 Alphabet,Total_Assets,Assets,2018.0,FY,2017,,2017-12-31,2019-02-05,0001652044-19-000004,197295000000,197295.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2018.0,FY,2017,,2017-12-31,2019-02-05,0001652044-19-000004,44793000000,44793.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2020.0,FY,2018,2018-01-01,2018-12-31,2021-02-03,0001652044-21-000010,25139000000,25139.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2020.0,FY,2018,2018-01-01,2018-12-31,2021-02-03,0001652044-21-000010,59549000000,59549.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2020.0,FY,2018,2018-01-01,2018-12-31,2021-02-03,0001652044-21-000010,-13179000000,-13179.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2020.0,FY,2018,2018-01-01,2018-12-31,2021-02-03,0001652044-21-000010,6923000000,6923.0,Duration
@@ -75,6 +81,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2020.0,FY,2018,2018-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2021.0,FY,2018,,2018-12-31,2022-02-02,0001652044-22-000019,177628000000,177628.0,Instant
 Alphabet,Total_Assets,Assets,2019.0,FY,2018,,2018-12-31,2020-02-04,0001652044-20-000008,232792000000,232792.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2019.0,FY,2018,,2018-12-31,2020-02-04,0001652044-20-000008,55164000000,55164.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2021.0,FY,2019,2019-01-01,2019-12-31,2022-02-02,0001652044-22-000019,23548000000,23548.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2021.0,FY,2019,2019-01-01,2019-12-31,2022-02-02,0001652044-22-000019,71896000000,71896.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2021.0,FY,2019,2019-01-01,2019-12-31,2022-02-02,0001652044-22-000019,-23209000000,-23209.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2021.0,FY,2019,2019-01-01,2019-12-31,2022-02-02,0001652044-22-000019,9551000000,9551.0,Duration
@@ -88,6 +95,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2021.0,FY,2019,2019-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2022.0,FY,2019,,2019-12-31,2023-02-03,0001652044-23-000016,201442000000,201442.0,Instant
 Alphabet,Total_Assets,Assets,2020.0,FY,2019,,2019-12-31,2021-02-03,0001652044-21-000010,275909000000,275909.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2020.0,FY,2019,,2019-12-31,2021-02-03,0001652044-21-000010,74467000000,74467.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2022.0,FY,2020,2020-01-01,2020-12-31,2023-02-03,0001652044-23-000016,22281000000,22281.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2022.0,FY,2020,2020-01-01,2020-12-31,2023-02-03,0001652044-23-000016,84732000000,84732.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2022.0,FY,2020,2020-01-01,2020-12-31,2023-02-03,0001652044-23-000016,-24408000000,-24408.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2022.0,FY,2020,2020-01-01,2020-12-31,2023-02-03,0001652044-23-000016,11052000000,11052.0,Duration
@@ -101,6 +109,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2022.0,FY,2020,2020-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2023.0,FY,2020,,2020-12-31,2024-01-31,0001652044-24-000022,222544000000,222544.0,Instant
 Alphabet,Total_Assets,Assets,2021.0,FY,2020,,2020-12-31,2022-02-02,0001652044-22-000019,319616000000,319616.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2021.0,FY,2020,,2020-12-31,2022-02-02,0001652044-22-000019,97072000000,97072.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2023.0,FY,2021,2021-01-01,2021-12-31,2024-01-31,0001652044-24-000022,24640000000,24640.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2023.0,FY,2021,2021-01-01,2021-12-31,2024-01-31,0001652044-24-000022,110939000000,110939.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2023.0,FY,2021,2021-01-01,2021-12-31,2024-01-31,0001652044-24-000022,-61362000000,-61362.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2023.0,FY,2021,2021-01-01,2021-12-31,2024-01-31,0001652044-24-000022,13510000000,13510.0,Duration
@@ -114,6 +123,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2023.0,FY,2021,2021-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2024.0,FY,2021,,2021-12-31,2025-02-05,0001652044-25-000014,251635000000,251635.0,Instant
 Alphabet,Total_Assets,Assets,2022.0,FY,2021,,2021-12-31,2023-02-03,0001652044-23-000016,359268000000,359268.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2022.0,FY,2021,,2021-12-31,2023-02-03,0001652044-23-000016,107633000000,107633.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2024.0,FY,2022,2022-01-01,2022-12-31,2025-02-05,0001652044-25-000014,31485000000,31485.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2024.0,FY,2022,2022-01-01,2022-12-31,2025-02-05,0001652044-25-000014,126203000000,126203.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2024.0,FY,2022,2022-01-01,2022-12-31,2025-02-05,0001652044-25-000014,-69757000000,-69757.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2024.0,FY,2022,2022-01-01,2022-12-31,2025-02-05,0001652044-25-000014,15724000000,15724.0,Duration
@@ -127,6 +137,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2024.0,FY,2022,2022-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2025.0,FY,2022,,2022-12-31,2026-02-05,0001652044-26-000018,256144000000,256144.0,Instant
 Alphabet,Total_Assets,Assets,2023.0,FY,2022,,2022-12-31,2024-01-31,0001652044-24-000022,365264000000,365264.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2023.0,FY,2022,,2022-12-31,2024-01-31,0001652044-24-000022,109120000000,109120.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2025.0,FY,2023,2023-01-01,2023-12-31,2026-02-05,0001652044-26-000018,32251000000,32251.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2025.0,FY,2023,2023-01-01,2023-12-31,2026-02-05,0001652044-26-000018,133332000000,133332.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2025.0,FY,2023,2023-01-01,2023-12-31,2026-02-05,0001652044-26-000018,-72093000000,-72093.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2025.0,FY,2023,2023-01-01,2023-12-31,2026-02-05,0001652044-26-000018,16425000000,16425.0,Duration
@@ -140,6 +151,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2025.0,FY,2023,2023-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2025.0,FY,2023,,2023-12-31,2026-02-05,0001652044-26-000018,283379000000,283379.0,Instant
 Alphabet,Total_Assets,Assets,2024.0,FY,2023,,2023-12-31,2025-02-05,0001652044-25-000014,402392000000,402392.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2024.0,FY,2023,,2023-12-31,2025-02-05,0001652044-25-000014,119013000000,119013.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2025.0,FY,2024,2024-01-01,2024-12-31,2026-02-05,0001652044-26-000018,52535000000,52535.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2025.0,FY,2024,2024-01-01,2024-12-31,2026-02-05,0001652044-26-000018,146306000000,146306.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2025.0,FY,2024,2024-01-01,2024-12-31,2026-02-05,0001652044-26-000018,-79733000000,-79733.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2025.0,FY,2024,2024-01-01,2024-12-31,2026-02-05,0001652044-26-000018,14188000000,14188.0,Duration
@@ -153,6 +165,7 @@ Alphabet,Selling_Marketing,SellingAndMarketingExpense,2025.0,FY,2024,2024-01-01,
 Alphabet,Stockholders_Equity,StockholdersEquity,2025.0,FY,2024,,2024-12-31,2026-02-05,0001652044-26-000018,325084000000,325084.0,Instant
 Alphabet,Total_Assets,Assets,2025.0,FY,2024,,2024-12-31,2026-02-05,0001652044-26-000018,450256000000,450256.0,Instant
 Alphabet,Total_Liabilities,Liabilities,2025.0,FY,2024,,2024-12-31,2026-02-05,0001652044-26-000018,125172000000,125172.0,Instant
+Alphabet,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2025.0,FY,2025,2025-01-01,2025-12-31,2026-02-05,0001652044-26-000018,91447000000,91447.0,Duration
 Alphabet,Cost_of_Revenue,CostOfRevenue,2025.0,FY,2025,2025-01-01,2025-12-31,2026-02-05,0001652044-26-000018,162535000000,162535.0,Duration
 Alphabet,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2025.0,FY,2025,2025-01-01,2025-12-31,2026-02-05,0001652044-26-000018,-37388000000,-37388.0,Duration
 Alphabet,General_Admin,GeneralAndAdministrativeExpense,2025.0,FY,2025,2025-01-01,2025-12-31,2026-02-05,0001652044-26-000018,21482000000,21482.0,Duration
@@ -243,6 +256,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2014.0,FY,201
 Apple,Stockholders_Equity,StockholdersEquity,2015.0,FY,2012,,2012-09-29,2015-10-28,0001193125-15-356351,118210000000,118210.0,Instant
 Apple,Total_Assets,Assets,2013.0,FY,2012,,2012-09-29,2013-10-30,0001193125-13-416534,176064000000,176064.0,Instant
 Apple,Total_Liabilities,Liabilities,2013.0,FY,2012,,2012-09-29,2013-10-30,0001193125-13-416534,57854000000,57854.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2015.0,FY,2013,2012-09-30,2013-09-28,2015-10-28,0001193125-15-356351,8165000000,8165.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2015.0,FY,2013,2012-09-30,2013-09-28,2015-10-28,0001193125-15-356351,106606000000,106606.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2013.0,FY,2013,2012-09-30,2013-09-28,2013-10-30,0001193125-13-416534,-16379000000,-16379.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2013.0,FY,2013,2012-09-30,2013-09-28,2013-10-30,0001193125-13-416534,-33774000000,-33774.0,Duration
@@ -256,6 +270,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2015.0,FY,201
 Apple,Stockholders_Equity,StockholdersEquity,2016.0,FY,2013,,2013-09-28,2016-10-26,0001628280-16-020309,123549000000,123549.0,Instant
 Apple,Total_Assets,Assets,2014.0,FY,2013,,2013-09-28,2014-10-27,0001193125-14-383437,207000000000,207000.0,Instant
 Apple,Total_Liabilities,Liabilities,2014.0,FY,2013,,2013-09-28,2014-10-27,0001193125-14-383437,83451000000,83451.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2016.0,FY,2014,2013-09-29,2014-09-27,2016-10-26,0001628280-16-020309,9571000000,9571.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2016.0,FY,2014,2013-09-29,2014-09-27,2016-10-26,0001628280-16-020309,112258000000,112258.0,Duration
 Apple,Net_Income,NetIncomeLoss,2016.0,FY,2014,2013-09-29,2014-09-27,2016-10-26,0001628280-16-020309,39510000000,39510.0,Duration
 Apple,Operating_Income,OperatingIncomeLoss,2016.0,FY,2014,2013-09-29,2014-09-27,2016-10-26,0001628280-16-020309,52503000000,52503.0,Duration
@@ -266,6 +281,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2016.0,FY,201
 Apple,Stockholders_Equity,StockholdersEquity,2017.0,FY,2014,,2014-09-27,2017-11-03,0000320193-17-000070,111547000000,111547.0,Instant
 Apple,Total_Assets,Assets,2015.0,FY,2014,,2014-09-27,2015-10-28,0001193125-15-356351,231839000000,231839.0,Instant
 Apple,Total_Liabilities,Liabilities,2015.0,FY,2014,,2014-09-27,2015-10-28,0001193125-15-356351,120292000000,120292.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2017.0,FY,2015,2014-09-28,2015-09-26,2017-11-03,0000320193-17-000070,11247000000,11247.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2017.0,FY,2015,2014-09-28,2015-09-26,2017-11-03,0000320193-17-000070,140089000000,140089.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2017.0,FY,2015,2014-09-28,2015-09-26,2017-11-03,0000320193-17-000070,-17716000000,-17716.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2017.0,FY,2015,2014-09-28,2015-09-26,2017-11-03,0000320193-17-000070,-56274000000,-56274.0,Duration
@@ -279,6 +295,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2017.0,FY,201
 Apple,Stockholders_Equity,StockholdersEquity,2018.0,FY,2015,,2015-09-26,2018-11-05,0000320193-18-000145,119355000000,119355.0,Instant
 Apple,Total_Assets,Assets,2016.0,FY,2015,,2015-09-26,2016-10-26,0001628280-16-020309,290345000000,290345.0,Instant
 Apple,Total_Liabilities,Liabilities,2016.0,FY,2015,,2015-09-26,2016-10-26,0001628280-16-020309,170990000000,170990.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2018.0,FY,2016,2015-09-27,2016-09-24,2018-11-05,0000320193-18-000145,12734000000,12734.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2018.0,FY,2016,2015-09-27,2016-09-24,2018-11-05,0000320193-18-000145,131376000000,131376.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2018.0,FY,2016,2015-09-27,2016-09-24,2018-11-05,0000320193-18-000145,-20890000000,-20890.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2018.0,FY,2016,2015-09-27,2016-09-24,2018-11-05,0000320193-18-000145,-45977000000,-45977.0,Duration
@@ -292,6 +309,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2018.0,FY,201
 Apple,Stockholders_Equity,StockholdersEquity,2019.0,FY,2016,,2016-09-24,2019-10-31,0000320193-19-000119,128249000000,128249.0,Instant
 Apple,Total_Assets,Assets,2017.0,FY,2016,,2016-09-24,2017-11-03,0000320193-17-000070,321686000000,321686.0,Instant
 Apple,Total_Liabilities,Liabilities,2017.0,FY,2016,,2016-09-24,2017-11-03,0000320193-17-000070,193437000000,193437.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2019.0,FY,2017,2016-09-25,2017-09-30,2019-10-31,0000320193-19-000119,12451000000,12451.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2019.0,FY,2017,2016-09-25,2017-09-30,2019-10-31,0000320193-19-000119,141048000000,141048.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2019.0,FY,2017,2016-09-25,2017-09-30,2019-10-31,0000320193-19-000119,-17974000000,-17974.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2019.0,FY,2017,2016-09-25,2017-09-30,2019-10-31,0000320193-19-000119,-46446000000,-46446.0,Duration
@@ -305,6 +323,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2019.0,FY,201
 Apple,Stockholders_Equity,StockholdersEquity,2020.0,FY,2017,,2017-09-30,2020-10-30,0000320193-20-000096,134047000000,134047.0,Instant
 Apple,Total_Assets,Assets,2018.0,FY,2017,,2017-09-30,2018-11-05,0000320193-18-000145,375319000000,375319.0,Instant
 Apple,Total_Liabilities,Liabilities,2018.0,FY,2017,,2017-09-30,2018-11-05,0000320193-18-000145,241272000000,241272.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2020.0,FY,2018,2017-10-01,2018-09-29,2020-10-30,0000320193-20-000096,13313000000,13313.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2020.0,FY,2018,2017-10-01,2018-09-29,2020-10-30,0000320193-20-000096,163756000000,163756.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2020.0,FY,2018,2017-10-01,2018-09-29,2020-10-30,0000320193-20-000096,-87876000000,-87876.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2020.0,FY,2018,2017-10-01,2018-09-29,2020-10-30,0000320193-20-000096,16066000000,16066.0,Duration
@@ -318,6 +337,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2020.0,FY,201
 Apple,Stockholders_Equity,StockholdersEquity,2021.0,FY,2018,,2018-09-29,2021-10-29,0000320193-21-000105,107147000000,107147.0,Instant
 Apple,Total_Assets,Assets,2019.0,FY,2018,,2018-09-29,2019-10-31,0000320193-19-000119,365725000000,365725.0,Instant
 Apple,Total_Liabilities,Liabilities,2019.0,FY,2018,,2018-09-29,2019-10-31,0000320193-19-000119,258578000000,258578.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2021.0,FY,2019,2018-09-30,2019-09-28,2021-10-29,0000320193-21-000105,10495000000,10495.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2021.0,FY,2019,2018-09-30,2019-09-28,2021-10-29,0000320193-21-000105,161782000000,161782.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2021.0,FY,2019,2018-09-30,2019-09-28,2021-10-29,0000320193-21-000105,-90976000000,-90976.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2021.0,FY,2019,2018-09-30,2019-09-28,2021-10-29,0000320193-21-000105,45896000000,45896.0,Duration
@@ -331,6 +351,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2021.0,FY,201
 Apple,Stockholders_Equity,StockholdersEquity,2022.0,FY,2019,,2019-09-28,2022-10-28,0000320193-22-000108,90488000000,90488.0,Instant
 Apple,Total_Assets,Assets,2020.0,FY,2019,,2019-09-28,2020-10-30,0000320193-20-000096,338516000000,338516.0,Instant
 Apple,Total_Liabilities,Liabilities,2020.0,FY,2019,,2019-09-28,2020-10-30,0000320193-20-000096,248028000000,248028.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2022.0,FY,2020,2019-09-29,2020-09-26,2022-10-28,0000320193-22-000108,7309000000,7309.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2022.0,FY,2020,2019-09-29,2020-09-26,2022-10-28,0000320193-22-000108,169559000000,169559.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2022.0,FY,2020,2019-09-29,2020-09-26,2022-10-28,0000320193-22-000108,-86820000000,-86820.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2022.0,FY,2020,2019-09-29,2020-09-26,2022-10-28,0000320193-22-000108,-4289000000,-4289.0,Duration
@@ -344,6 +365,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2022.0,FY,202
 Apple,Stockholders_Equity,StockholdersEquity,2023.0,FY,2020,,2020-09-26,2023-11-03,0000320193-23-000106,65339000000,65339.0,Instant
 Apple,Total_Assets,Assets,2021.0,FY,2020,,2020-09-26,2021-10-29,0000320193-21-000105,323888000000,323888.0,Instant
 Apple,Total_Liabilities,Liabilities,2021.0,FY,2020,,2020-09-26,2021-10-29,0000320193-21-000105,258549000000,258549.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2023.0,FY,2021,2020-09-27,2021-09-25,2023-11-03,0000320193-23-000106,11085000000,11085.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2023.0,FY,2021,2020-09-27,2021-09-25,2023-11-03,0000320193-23-000106,212981000000,212981.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2023.0,FY,2021,2020-09-27,2021-09-25,2023-11-03,0000320193-23-000106,-93353000000,-93353.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2023.0,FY,2021,2020-09-27,2021-09-25,2023-11-03,0000320193-23-000106,-14545000000,-14545.0,Duration
@@ -357,6 +379,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2023.0,FY,202
 Apple,Stockholders_Equity,StockholdersEquity,2024.0,FY,2021,,2021-09-25,2024-11-01,0000320193-24-000123,63090000000,63090.0,Instant
 Apple,Total_Assets,Assets,2022.0,FY,2021,,2021-09-25,2022-10-28,0000320193-22-000108,351002000000,351002.0,Instant
 Apple,Total_Liabilities,Liabilities,2022.0,FY,2021,,2021-09-25,2022-10-28,0000320193-22-000108,287912000000,287912.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2024.0,FY,2022,2021-09-26,2022-09-24,2024-11-01,0000320193-24-000123,10708000000,10708.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2024.0,FY,2022,2021-09-26,2022-09-24,2024-11-01,0000320193-24-000123,223546000000,223546.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2024.0,FY,2022,2021-09-26,2022-09-24,2024-11-01,0000320193-24-000123,-110749000000,-110749.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2024.0,FY,2022,2021-09-26,2022-09-24,2024-11-01,0000320193-24-000123,-22354000000,-22354.0,Duration
@@ -370,6 +393,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2024.0,FY,202
 Apple,Stockholders_Equity,StockholdersEquity,2025.0,FY,2022,,2022-09-24,2025-10-31,0000320193-25-000079,50672000000,50672.0,Instant
 Apple,Total_Assets,Assets,2023.0,FY,2022,,2022-09-24,2023-11-03,0000320193-23-000106,352755000000,352755.0,Instant
 Apple,Total_Liabilities,Liabilities,2023.0,FY,2022,,2022-09-24,2023-11-03,0000320193-23-000106,302083000000,302083.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2025.0,FY,2023,2022-09-25,2023-09-30,2025-10-31,0000320193-25-000079,10959000000,10959.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2025.0,FY,2023,2022-09-25,2023-09-30,2025-10-31,0000320193-25-000079,214137000000,214137.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2025.0,FY,2023,2022-09-25,2023-09-30,2025-10-31,0000320193-25-000079,-108488000000,-108488.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2025.0,FY,2023,2022-09-25,2023-09-30,2025-10-31,0000320193-25-000079,3705000000,3705.0,Duration
@@ -383,6 +407,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2025.0,FY,202
 Apple,Stockholders_Equity,StockholdersEquity,2026.0,FY,2023,,2023-09-30,2026-11-03,0000320193-26-000026,62146000000,62146.0,Instant
 Apple,Total_Assets,Assets,2024.0,FY,2023,,2023-09-30,2024-11-01,0000320193-24-000123,352583000000,352583.0,Instant
 Apple,Total_Liabilities,Liabilities,2024.0,FY,2023,,2023-09-30,2024-11-01,0000320193-24-000123,290437000000,290437.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2026.0,FY,2024,2023-10-01,2024-09-28,2026-11-03,0000320193-26-000026,9447000000,9447.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2026.0,FY,2024,2023-10-01,2024-09-28,2026-11-03,0000320193-26-000026,210352000000,210352.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2026.0,FY,2024,2023-10-01,2024-09-28,2026-11-03,0000320193-26-000026,-121983000000,-121983.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2026.0,FY,2024,2023-10-01,2024-09-28,2026-11-03,0000320193-26-000026,2935000000,2935.0,Duration
@@ -396,6 +421,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2026.0,FY,202
 Apple,Stockholders_Equity,StockholdersEquity,2026.0,FY,2024,,2024-09-28,2026-11-03,0000320193-26-000026,56950000000,56950.0,Instant
 Apple,Total_Assets,Assets,2025.0,FY,2024,,2024-09-28,2025-10-31,0000320193-25-000079,364980000000,364980.0,Instant
 Apple,Total_Liabilities,Liabilities,2025.0,FY,2024,,2024-09-28,2025-10-31,0000320193-25-000079,308030000000,308030.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2026.0,FY,2025,2024-09-29,2025-09-27,2026-11-03,0000320193-26-000026,12715000000,12715.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2026.0,FY,2025,2024-09-29,2025-09-27,2026-11-03,0000320193-26-000026,220960000000,220960.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2026.0,FY,2025,2024-09-29,2025-09-27,2026-11-03,0000320193-26-000026,-120686000000,-120686.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2026.0,FY,2025,2024-09-29,2025-09-27,2026-11-03,0000320193-26-000026,15195000000,15195.0,Duration
@@ -409,6 +435,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2026.0,FY,202
 Apple,Stockholders_Equity,StockholdersEquity,2026.0,FY,2025,,2025-09-27,2026-11-03,0000320193-26-000026,73733000000,73733.0,Instant
 Apple,Total_Assets,Assets,2026.0,FY,2025,,2025-09-27,2026-11-03,0000320193-26-000026,359241000000,359241.0,Instant
 Apple,Total_Liabilities,Liabilities,2026.0,FY,2025,,2025-09-27,2026-11-03,0000320193-26-000026,285508000000,285508.0,Instant
+Apple,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2026.0,FY,2026,2025-09-28,2026-09-26,2026-11-03,0000320193-26-000026,9041000000,9041.0,Duration
 Apple,Cost_of_Revenue,CostOfGoodsAndServicesSold,2026.0,FY,2026,2025-09-28,2026-09-26,2026-11-03,0000320193-26-000026,245232000000,245232.0,Duration
 Apple,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2026.0,FY,2026,2025-09-28,2026-09-26,2026-11-03,0000320193-26-000026,-127446000000,-127446.0,Duration
 Apple,Investing_Cash_Flow,NetCashProvidedByUsedInInvestingActivities,2026.0,FY,2026,2025-09-28,2026-09-26,2026-11-03,0000320193-26-000026,-17280000000,-17280.0,Duration
@@ -422,6 +449,7 @@ Apple,Selling_General_Admin,SellingGeneralAndAdministrativeExpense,2026.0,FY,202
 Apple,Stockholders_Equity,StockholdersEquity,2026.0,FY,2026,,2026-09-26,2026-11-03,0000320193-26-000026,112093000000,112093.0,Instant
 Apple,Total_Assets,Assets,2026.0,FY,2026,,2026-09-26,2026-11-03,0000320193-26-000026,404548000000,404548.0,Instant
 Apple,Total_Liabilities,Liabilities,2026.0,FY,2026,,2026-09-26,2026-11-03,0000320193-26-000026,292455000000,292455.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2010.0,FY,2008,2007-07-01,2008-06-30,2010-07-30,0001193125-10-171791,3182000000,3182.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2010.0,FY,2008,2007-07-01,2008-06-30,2010-07-30,0001193125-10-171791,11598000000,11598.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2010.0,FY,2008,2007-07-01,2008-06-30,2010-07-30,0001193125-10-171791,-12934000000,-12934.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2010.0,FY,2008,2007-07-01,2008-06-30,2010-07-30,0001193125-10-171791,5127000000,5127.0,Duration
@@ -433,6 +461,7 @@ Microsoft,Research_Development,ResearchAndDevelopmentExpense,2010.0,FY,2008,2007
 Microsoft,Revenue,Revenues,2010.0,FY,2008,2007-07-01,2008-06-30,2010-07-30,0001193125-10-171791,60420000000,60420.0,Duration
 Microsoft,Selling_Marketing,SellingAndMarketingExpense,2010.0,FY,2008,2007-07-01,2008-06-30,2010-07-30,0001193125-10-171791,13260000000,13260.0,Duration
 Microsoft,Stockholders_Equity,StockholdersEquity,2010.0,FY,2008,,2008-06-30,2010-07-30,0001193125-10-171791,36286000000,36286.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2011.0,FY,2009,2008-07-01,2009-06-30,2011-07-28,0001193125-11-200680,3119000000,3119.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2011.0,FY,2009,2008-07-01,2009-06-30,2011-07-28,0001193125-11-200680,12155000000,12155.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2011.0,FY,2009,2008-07-01,2009-06-30,2011-07-28,0001193125-11-200680,-7463000000,-7463.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2011.0,FY,2009,2008-07-01,2009-06-30,2011-07-28,0001193125-11-200680,4030000000,4030.0,Duration
@@ -445,6 +474,7 @@ Microsoft,Revenue,SalesRevenueNet,2011.0,FY,2009,2008-07-01,2009-06-30,2011-07-2
 Microsoft,Selling_Marketing,SellingAndMarketingExpense,2011.0,FY,2009,2008-07-01,2009-06-30,2011-07-28,0001193125-11-200680,12879000000,12879.0,Duration
 Microsoft,Stockholders_Equity,StockholdersEquity,2011.0,FY,2009,,2009-06-30,2011-07-28,0001193125-11-200680,39558000000,39558.0,Instant
 Microsoft,Total_Assets,Assets,2010.0,FY,2009,,2009-06-30,2010-07-30,0001193125-10-171791,77888000000,77888.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2012.0,FY,2010,2009-07-01,2010-06-30,2012-07-26,0001193125-12-316848,1977000000,1977.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2012.0,FY,2010,2009-07-01,2010-06-30,2012-07-26,0001193125-12-316848,12395000000,12395.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2012.0,FY,2010,2009-07-01,2010-06-30,2012-07-26,0001193125-12-316848,-13291000000,-13291.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2012.0,FY,2010,2009-07-01,2010-06-30,2012-07-26,0001193125-12-316848,4063000000,4063.0,Duration
@@ -458,6 +488,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2012.0,FY,2010,2009-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2012.0,FY,2010,,2010-06-30,2012-07-26,0001193125-12-316848,46175000000,46175.0,Instant
 Microsoft,Total_Assets,Assets,2011.0,FY,2010,,2010-06-30,2011-07-28,0001193125-11-200680,86113000000,86113.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2011.0,FY,2010,,2010-06-30,2011-07-28,0001193125-11-200680,39938000000,39938.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2013.0,FY,2011,2010-07-01,2011-06-30,2013-07-30,0001193125-13-310206,2355000000,2355.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2013.0,FY,2011,2010-07-01,2011-06-30,2013-07-30,0001193125-13-310206,15577000000,15577.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2013.0,FY,2011,2010-07-01,2011-06-30,2013-07-30,0001193125-13-310206,-8376000000,-8376.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2013.0,FY,2011,2010-07-01,2011-06-30,2013-07-30,0001193125-13-310206,4222000000,4222.0,Duration
@@ -472,6 +503,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2013.0,FY,2011,2010-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2013.0,FY,2011,,2011-06-30,2013-07-30,0001193125-13-310206,57083000000,57083.0,Instant
 Microsoft,Total_Assets,Assets,2012.0,FY,2011,,2011-06-30,2012-07-26,0001193125-12-316848,108704000000,108704.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2012.0,FY,2011,,2011-06-30,2012-07-26,0001193125-12-316848,51621000000,51621.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2014.0,FY,2012,2011-07-01,2012-06-30,2014-07-31,0001193125-14-289961,2305000000,2305.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2014.0,FY,2012,2011-07-01,2012-06-30,2014-07-31,0001193125-14-289961,17530000000,17530.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2013.0,FY,2012,2011-07-01,2012-06-30,2013-07-30,0001193125-13-310206,-9408000000,-9408.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2014.0,FY,2012,2011-07-01,2012-06-30,2014-07-31,0001193125-14-289961,4569000000,4569.0,Duration
@@ -486,6 +518,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2014.0,FY,2012,2011-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2014.0,FY,2012,,2012-06-30,2014-07-31,0001193125-14-289961,66363000000,66363.0,Instant
 Microsoft,Total_Assets,Assets,2013.0,FY,2012,,2012-06-30,2013-07-30,0001193125-13-310206,121271000000,121271.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2013.0,FY,2012,,2012-06-30,2013-07-30,0001193125-13-310206,54908000000,54908.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2015.0,FY,2013,2012-07-01,2013-06-30,2015-07-31,0001193125-15-272806,4257000000,4257.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2015.0,FY,2013,2012-07-01,2013-06-30,2015-07-31,0001193125-15-272806,20385000000,20385.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2013.0,FY,2013,2012-07-01,2013-06-30,2013-07-30,0001193125-13-310206,-8148000000,-8148.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2015.0,FY,2013,2012-07-01,2013-06-30,2015-07-31,0001193125-15-272806,5013000000,5013.0,Duration
@@ -500,6 +533,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2015.0,FY,2013,2012-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2015.0,FY,2013,,2013-06-30,2015-07-31,0001193125-15-272806,78944000000,78944.0,Instant
 Microsoft,Total_Assets,Assets,2014.0,FY,2013,,2013-06-30,2014-07-31,0001193125-14-289961,142431000000,142431.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2014.0,FY,2013,,2013-06-30,2014-07-31,0001193125-14-289961,63487000000,63487.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2016.0,FY,2014,2013-07-01,2014-06-30,2016-07-28,0001193125-16-662209,5485000000,5485.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2016.0,FY,2014,2013-07-01,2014-06-30,2016-07-28,0001193125-16-662209,27078000000,27078.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2016.0,FY,2014,2013-07-01,2014-06-30,2016-07-28,0001193125-16-662209,4677000000,4677.0,Duration
 Microsoft,Net_Income,NetIncomeLoss,2016.0,FY,2014,2013-07-01,2014-06-30,2016-07-28,0001193125-16-662209,22074000000,22074.0,Duration
@@ -511,6 +545,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2016.0,FY,2014,2013-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2016.0,FY,2014,,2014-06-30,2016-07-28,0001193125-16-662209,89784000000,89784.0,Instant
 Microsoft,Total_Assets,Assets,2015.0,FY,2014,,2014-06-30,2015-07-31,0001193125-15-272806,172384000000,172384.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2015.0,FY,2014,,2014-06-30,2015-07-31,0001193125-15-272806,82600000000,82600.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2017.0,FY,2015,2014-07-01,2015-06-30,2017-08-02,0001564590-17-014900,5944000000,5944.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2017.0,FY,2015,2014-07-01,2015-06-30,2017-08-02,0001564590-17-014900,33038000000,33038.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2017.0,FY,2015,2014-07-01,2015-06-30,2017-08-02,0001564590-17-014900,4611000000,4611.0,Duration
 Microsoft,Net_Income,NetIncomeLoss,2017.0,FY,2015,2014-07-01,2015-06-30,2017-08-02,0001564590-17-014900,12193000000,12193.0,Duration
@@ -522,6 +557,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2017.0,FY,2015,2014-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2017.0,FY,2015,,2015-06-30,2017-08-02,0001564590-17-014900,80083000000,80083.0,Instant
 Microsoft,Total_Assets,Assets,2016.0,FY,2015,,2015-06-30,2016-07-28,0001193125-16-662209,174472000000,174472.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2016.0,FY,2015,,2015-06-30,2016-07-28,0001193125-16-662209,94389000000,94389.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2018.0,FY,2016,2015-07-01,2016-06-30,2018-08-03,0001564590-18-019062,8343000000,8343.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2017.0,FY,2016,2015-07-01,2016-06-30,2017-08-02,0001564590-17-014900,32780000000,32780.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2018.0,FY,2016,2015-07-01,2016-06-30,2018-08-03,0001564590-18-019062,-8393000000,-8393.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2018.0,FY,2016,2015-07-01,2016-06-30,2018-08-03,0001564590-18-019062,4563000000,4563.0,Duration
@@ -535,6 +571,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2018.0,FY,2016,2015-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2018.0,FY,2016,,2016-06-30,2018-08-03,0001564590-18-019062,83090000000,83090.0,Instant
 Microsoft,Total_Assets,Assets,2017.0,FY,2016,,2016-06-30,2017-08-02,0001564590-17-014900,193468000000,193468.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2017.0,FY,2016,,2016-06-30,2017-08-02,0001564590-17-014900,121471000000,121471.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2019.0,FY,2017,2016-07-01,2017-06-30,2019-08-01,0001564590-19-027952,8129000000,8129.0,Duration
 Microsoft,Cost_of_Revenue,CostOfRevenue,2017.0,FY,2017,2016-07-01,2017-06-30,2017-08-02,0001564590-17-014900,34261000000,34261.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2019.0,FY,2017,2016-07-01,2017-06-30,2019-08-01,0001564590-19-027952,8408000000,8408.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2019.0,FY,2017,2016-07-01,2017-06-30,2019-08-01,0001564590-19-027952,4481000000,4481.0,Duration
@@ -548,6 +585,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2019.0,FY,2017,2016-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2019.0,FY,2017,,2017-06-30,2019-08-01,0001564590-19-027952,87711000000,87711.0,Instant
 Microsoft,Total_Assets,Assets,2018.0,FY,2017,,2017-06-30,2018-08-03,0001564590-18-019062,250312000000,250312.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2018.0,FY,2017,,2017-06-30,2018-08-03,0001564590-18-019062,162601000000,162601.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2020.0,FY,2018,2017-07-01,2018-06-30,2020-07-30,0001564590-20-034944,11632000000,11632.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2020.0,FY,2018,2017-07-01,2018-06-30,2020-07-30,0001564590-20-034944,38353000000,38353.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2020.0,FY,2018,2017-07-01,2018-06-30,2020-07-30,0001564590-20-034944,-33590000000,-33590.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2020.0,FY,2018,2017-07-01,2018-06-30,2020-07-30,0001564590-20-034944,4754000000,4754.0,Duration
@@ -561,6 +599,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2020.0,FY,2018,2017-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2020.0,FY,2018,,2018-06-30,2020-07-30,0001564590-20-034944,82718000000,82718.0,Instant
 Microsoft,Total_Assets,Assets,2019.0,FY,2018,,2018-06-30,2019-08-01,0001564590-19-027952,258848000000,258848.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2019.0,FY,2018,,2018-06-30,2019-08-01,0001564590-19-027952,176130000000,176130.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2021.0,FY,2019,2018-07-01,2019-06-30,2021-07-29,0001564590-21-039151,13925000000,13925.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2021.0,FY,2019,2018-07-01,2019-06-30,2021-07-29,0001564590-21-039151,42910000000,42910.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2021.0,FY,2019,2018-07-01,2019-06-30,2021-07-29,0001564590-21-039151,-36887000000,-36887.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2021.0,FY,2019,2018-07-01,2019-06-30,2021-07-29,0001564590-21-039151,4885000000,4885.0,Duration
@@ -574,6 +613,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2021.0,FY,2019,2018-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2021.0,FY,2019,,2019-06-30,2021-07-29,0001564590-21-039151,102330000000,102330.0,Instant
 Microsoft,Total_Assets,Assets,2020.0,FY,2019,,2019-06-30,2020-07-30,0001564590-20-034944,286556000000,286556.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2020.0,FY,2019,,2019-06-30,2020-07-30,0001564590-20-034944,184226000000,184226.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2022.0,FY,2020,2019-07-01,2020-06-30,2022-07-28,0001564590-22-026876,15441000000,15441.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2022.0,FY,2020,2019-07-01,2020-06-30,2022-07-28,0001564590-22-026876,46078000000,46078.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2022.0,FY,2020,2019-07-01,2020-06-30,2022-07-28,0001564590-22-026876,-46031000000,-46031.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2022.0,FY,2020,2019-07-01,2020-06-30,2022-07-28,0001564590-22-026876,5111000000,5111.0,Duration
@@ -587,6 +627,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2022.0,FY,2020,2019-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2022.0,FY,2020,,2020-06-30,2022-07-28,0001564590-22-026876,118304000000,118304.0,Instant
 Microsoft,Total_Assets,Assets,2021.0,FY,2020,,2020-06-30,2021-07-29,0001564590-21-039151,301311000000,301311.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2021.0,FY,2020,,2020-06-30,2021-07-29,0001564590-21-039151,183007000000,183007.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2023.0,FY,2021,2020-07-01,2021-06-30,2023-07-27,0000950170-23-035122,20622000000,20622.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2023.0,FY,2021,2020-07-01,2021-06-30,2023-07-27,0000950170-23-035122,52232000000,52232.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2023.0,FY,2021,2020-07-01,2021-06-30,2023-07-27,0000950170-23-035122,-48486000000,-48486.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2023.0,FY,2021,2020-07-01,2021-06-30,2023-07-27,0000950170-23-035122,5107000000,5107.0,Duration
@@ -600,6 +641,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2023.0,FY,2021,2020-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2023.0,FY,2021,,2021-06-30,2023-07-27,0000950170-23-035122,141988000000,141988.0,Instant
 Microsoft,Total_Assets,Assets,2022.0,FY,2021,,2021-06-30,2022-07-28,0001564590-22-026876,333779000000,333779.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2022.0,FY,2021,,2021-06-30,2022-07-28,0001564590-22-026876,191791000000,191791.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2024.0,FY,2022,2021-07-01,2022-06-30,2024-07-30,0000950170-24-087843,23886000000,23886.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2024.0,FY,2022,2021-07-01,2022-06-30,2024-07-30,0000950170-24-087843,62650000000,62650.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2024.0,FY,2022,2021-07-01,2022-06-30,2024-07-30,0000950170-24-087843,-58876000000,-58876.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2024.0,FY,2022,2021-07-01,2022-06-30,2024-07-30,0000950170-24-087843,5900000000,5900.0,Duration
@@ -613,6 +655,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2024.0,FY,2022,2021-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2024.0,FY,2022,,2022-06-30,2024-07-30,0000950170-24-087843,166542000000,166542.0,Instant
 Microsoft,Total_Assets,Assets,2023.0,FY,2022,,2022-06-30,2023-07-27,0000950170-23-035122,364840000000,364840.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2023.0,FY,2022,,2022-06-30,2023-07-27,0000950170-23-035122,198298000000,198298.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2025.0,FY,2023,2022-07-01,2023-06-30,2025-07-30,0000950170-25-100235,28107000000,28107.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2025.0,FY,2023,2022-07-01,2023-06-30,2025-07-30,0000950170-25-100235,65863000000,65863.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2025.0,FY,2023,2022-07-01,2023-06-30,2025-07-30,0000950170-25-100235,-43935000000,-43935.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2025.0,FY,2023,2022-07-01,2023-06-30,2025-07-30,0000950170-25-100235,7575000000,7575.0,Duration
@@ -627,6 +670,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2025.0,FY,2023,2022-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2025.0,FY,2023,,2023-06-30,2025-07-30,0000950170-25-100235,206223000000,206223.0,Instant
 Microsoft,Total_Assets,Assets,2024.0,FY,2023,,2023-06-30,2024-07-30,0000950170-24-087843,411976000000,411976.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2024.0,FY,2023,,2023-06-30,2024-07-30,0000950170-24-087843,205753000000,205753.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2026.0,FY,2024,2023-07-01,2024-06-30,2026-07-29,0001193125-26-323660,44477000000,44477.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2026.0,FY,2024,2023-07-01,2024-06-30,2026-07-29,0001193125-26-323660,74114000000,74114.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2026.0,FY,2024,2023-07-01,2024-06-30,2026-07-29,0001193125-26-323660,-37757000000,-37757.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2026.0,FY,2024,2023-07-01,2024-06-30,2026-07-29,0001193125-26-323660,7609000000,7609.0,Duration
@@ -641,6 +685,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2026.0,FY,2024,2023-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2026.0,FY,2024,,2024-06-30,2026-07-29,0001193125-26-323660,268477000000,268477.0,Instant
 Microsoft,Total_Assets,Assets,2025.0,FY,2024,,2024-06-30,2025-07-30,0000950170-25-100235,512163000000,512163.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2025.0,FY,2024,,2024-06-30,2025-07-30,0000950170-25-100235,243686000000,243686.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2026.0,FY,2025,2024-07-01,2025-06-30,2026-07-29,0001193125-26-323660,64551000000,64551.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2026.0,FY,2025,2024-07-01,2025-06-30,2026-07-29,0001193125-26-323660,87831000000,87831.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2026.0,FY,2025,2024-07-01,2025-06-30,2026-07-29,0001193125-26-323660,-51699000000,-51699.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2026.0,FY,2025,2024-07-01,2025-06-30,2026-07-29,0001193125-26-323660,7223000000,7223.0,Duration
@@ -655,6 +700,7 @@ Microsoft,Selling_Marketing,SellingAndMarketingExpense,2026.0,FY,2025,2024-07-01
 Microsoft,Stockholders_Equity,StockholdersEquity,2026.0,FY,2025,,2025-06-30,2026-07-29,0001193125-26-323660,343479000000,343479.0,Instant
 Microsoft,Total_Assets,Assets,2026.0,FY,2025,,2025-06-30,2026-07-29,0001193125-26-323660,619003000000,619003.0,Instant
 Microsoft,Total_Liabilities,Liabilities,2026.0,FY,2025,,2025-06-30,2026-07-29,0001193125-26-323660,275524000000,275524.0,Instant
+Microsoft,Capital_Expenditure,PaymentsToAcquirePropertyPlantAndEquipment,2026.0,FY,2026,2025-07-01,2026-06-30,2026-07-29,0001193125-26-323660,115948000000,115948.0,Duration
 Microsoft,Cost_of_Revenue,CostOfGoodsAndServicesSold,2026.0,FY,2026,2025-07-01,2026-06-30,2026-07-29,0001193125-26-323660,106374000000,106374.0,Duration
 Microsoft,Financing_Cash_Flow,NetCashProvidedByUsedInFinancingActivities,2026.0,FY,2026,2025-07-01,2026-06-30,2026-07-29,0001193125-26-323660,-52546000000,-52546.0,Duration
 Microsoft,General_Admin,GeneralAndAdministrativeExpense,2026.0,FY,2026,2025-07-01,2026-06-30,2026-07-29,0001193125-26-323660,7956000000,7956.0,Duration
