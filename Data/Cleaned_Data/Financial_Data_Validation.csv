@@ -1,0 +1,55 @@
+Company,Fiscal_Year,End_Date,Missing_Required_Metrics,Operating_Income_Difference,Operating_Expenses_Difference,Operating_Expense_Component_Gap,Operating_Expenses_Source,Component_Reconciliation_Status,Duplicate_Company_Period,Analysis_Ready
+Alphabet,2012,2012-12-31,"Revenue, Cost_of_Revenue, Gross_Profit, Operating_Expenses, Operating_Income, Net_Income",,,,Unavailable,Not testable - missing inputs,False,False
+Alphabet,2013,2013-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2014,2014-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2015,2015-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2016,2016-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2017,2017-12-31,,-2736.0,,2736.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Alphabet,2018,2018-12-31,,-5071.0,,5071.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Alphabet,2019,2019-12-31,,-1697.0,,1697.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Alphabet,2020,2020-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2021,2021-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2022,2022-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2023,2023-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2024,2024-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Alphabet,2025,2025-12-31,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Apple,2006,2006-09-30,"Revenue, Cost_of_Revenue, Gross_Profit, Operating_Expenses, Operating_Income, Net_Income",,,,Unavailable,Not testable - missing inputs,False,False
+Apple,2007,2007-09-29,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2008,2008-09-27,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2009,2009-09-26,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2010,2010-09-25,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2011,2011-09-24,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2012,2012-09-29,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2013,2013-09-28,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2014,2014-09-27,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2015,2015-09-26,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2016,2016-09-24,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2017,2017-09-30,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2018,2018-09-29,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2019,2019-09-28,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2020,2020-09-26,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2021,2021-09-25,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2022,2022-09-24,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2023,2023-09-30,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2024,2024-09-28,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2025,2025-09-27,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Apple,2026,2026-09-26,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2008,2008-06-30,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2009,2009-06-30,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2010,2010-06-30,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2011,2011-06-30,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2012,2012-06-30,,-6193.0,6193.0,6193.0,SEC reported OperatingExpenses tag,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2013,2013-06-30,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2014,2014-06-30,,-127.0,127.0,127.0,SEC reported OperatingExpenses tag,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2015,2015-06-30,,-10011.0,10011.0,10011.0,SEC reported OperatingExpenses tag,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2016,2016-06-30,,-1110.0,,1110.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2017,2017-06-30,,-306.0,,306.0,Derived: Gross Profit - reported Operating Income,Component gap - investigate classification or omitted expenses,False,True
+Microsoft,2018,2018-06-30,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2019,2019-06-30,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2020,2020-06-30,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2021,2021-06-30,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2022,2022-06-30,,0.0,,0.0,Derived: Gross Profit - reported Operating Income,Matched,False,True
+Microsoft,2023,2023-06-30,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2024,2024-06-30,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2025,2025-06-30,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
+Microsoft,2026,2026-06-30,,0.0,0.0,0.0,SEC reported OperatingExpenses tag,Matched,False,True
