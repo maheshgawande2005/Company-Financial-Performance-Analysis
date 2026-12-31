@@ -2,6 +2,10 @@
 
 ### A Comparative Financial Analysis of Apple, Microsoft and Alphabet Using SEC EDGAR
 
+## 📄 Project Report
+
+[View Company Financial Performance Analysis Report (PDF)](https://github.com/maheshgawande2005/Company-Financial-Performance-Analysis/blob/main/Business_Insights_and_Recommendations_Report.pdf)
+
 ## Project Overview
 
 This is an end-to-end financial data analytics project comparing the financial performance of three leading technology companies: Apple, Microsoft and Alphabet.
